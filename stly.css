@@ -1,0 +1,129 @@
+*{ 
+    background-color: white;
+}
+
+.logo{
+    font-family: "Racing Sans One",sans-serif;
+    margin: 10px;
+    margin-left: 85px;
+    display: inline-block;
+}
+
+.slactio{
+    margin: 25px;
+     margin-left: 270px;
+     font-family: "Racing Sans One",sans-serif;
+      display: inline-block;
+}
+
+.slactio a{
+ text-decoration: none;
+ margin-left: 40px ;
+ color: black;
+   display: inline-block;
+}
+
+.Sign{
+    margin: 20px;
+     margin-left: 290px;
+     display: flex;
+       
+}
+
+.Sign button{
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    
+    border-radius: 5px;
+      display: inline-block;
+}
+
+.Sign p{
+    margin-right: 25px;
+        font-family: "Racing Sans One",sans-serif;
+          display: inline-block;
+}
+
+.main{
+    display:flex;
+    justify-content:space-around ;
+    margin-top: 65px;
+    /* margin-left: 220px; */
+    width: 100%;
+}
+
+
+.hading{
+    font-family: "Racing Sans One",sans-serif;
+ font-size: 36px;
+}
+
+.main p{
+    font-size: 20px;
+}
+
+.nav{
+    display: flex;
+}
+.hading button{
+     
+    height: 45PX;
+    display: inline-block;
+    border-radius: 3PX;
+    padding: 15PX;
+    width: 190PX;
+
+}
+
+.HAID{
+    
+    font-family: "Racing Sans One",sans-serif;
+    margin-left: 100px ;
+    font-size: 50PX;
+    margin-top: 100PX;
+}
+
+.line{
+      font-family: "Racing Sans One",sans-serif;
+       margin-left: 100px ;
+       font-size: 20px;
+}
+
+.foter{
+    
+display: flex;
+margin-top: 60px;
+  margin-left: 50px;
+}
+
+
+
+
+.foter1{
+margin-left: 120px ;
+  font-family: "Racing Sans One",sans-serif;
+  font-size: 18px;
+  display: inline-block;
+}
+
+  
+
+
+
+.foter2{
+margin-left: 120px ;
+  font-family: "Racing Sans One",sans-serif;
+  font-size: 18px;
+  display: inline-block;
+}
+
+.foter3{
+margin-left: 120px ;
+  font-family: "Racing Sans One",sans-serif;
+  font-size: 18px;
+  display: inline-block;
+}
+
+
+
+
